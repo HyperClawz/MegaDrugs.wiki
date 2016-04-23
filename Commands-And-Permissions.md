@@ -1,9 +1,9 @@
 ![](http://i.imgur.com/vCbE8xj.png)
 
 **Commands:**
-*** **/drugs** Opens The Drug Store**
-*** **/drugsinfo** Shows Drug Effects**
-*** **/megadrugs** Shows Plugin Info And Commands/Permissions**
+* **/drugs Opens The Drug Store**
+* **/drugsinfo Shows Drug Effects**
+* **/megadrugs Shows Plugin Info And Commands/Permissions**
 
 **Permissions:**
 * **drugs.use - Lets you do /drugs**
