@@ -1,9 +1,9 @@
 ![](http://i.imgur.com/vCbE8xj.png)
 
 **Commands:**
-**/drugs**
-**/drugsinfo**
-**/megadrugs**
+* **/drugs**
+* **/drugsinfo**
+* **/megadrugs**
 
 **Permissions:**
 * **drugs.use - Lets you do /drugs**
