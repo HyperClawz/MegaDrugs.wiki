@@ -7,4 +7,4 @@
 ![](http://i.imgur.com/Cv9zA5p.gif)
 
 **/megadrugs Plugin Information**
-![](http://i.imgur.com/Iev5u9l.png)
+![](http://i.imgur.com/TGhvVYe.png)
