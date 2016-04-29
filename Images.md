@@ -1,10 +1,10 @@
 ![](http://i.imgur.com/vCbE8xj.png)
 
 **/drugs GUI**
-![](http://i.imgur.com/kKHFIst.gif)
+![](http://i.imgur.com/zlmqvnE.gif)
 
-**/drugsinfo GUI**
-![](http://i.imgur.com/8HR9xP3.gif)
+**/drinks GUI**
+![](http://i.imgur.com/Cv9zA5p.gif)
 
 **/megadrugs Plugin Information**
 ![](http://i.imgur.com/Iev5u9l.png)
