@@ -11,8 +11,8 @@
 * * **/drugdealercreate**
 
 * **Permissions:**
-* * **drugs.dealercreate**
-* * **drugs.help -  Lets  you do /megadrugs**
-* * ** seeds.devildust**
-* * ** seeds.meth**
+* **drugs.dealercreate**
+* **drugs.help -  Lets  you do /megadrugs**
+* ** seeds.devildust**
+* ** seeds.meth**
 * * ** seeds.marijuana**
