@@ -2,4 +2,4 @@
 
 **Price: 2.50 USD**
 * **Spigot Premium Skript**
-* **https://www.spigotmc.org/resources/mega-drugs-skript.22241/**
+* **https://www.spigotmc.org/resources/mega-drugs.22500/**
